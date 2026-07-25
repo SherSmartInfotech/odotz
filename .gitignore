@@ -1,0 +1,55 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.swn
+*.tmp
+*.temp
+.vscode/
+.idea/
+
+# Logs
+error_log
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies / Build artifacts
+node_modules/
+dist/
+build/
+.cache/
+.vite/
+
+# Server configs
+.htaccess
+.htpasswd
+
+# PHP backend scripts
+*.php
+
+# Source maps
+css/maps/
+*.css.map
+*.js.map
+
+# Legacy demo / unused template
+demo/
+
+# Full site backup (do not commit backups)
+Site Backup/
+
+# Archives
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# OS generated files
+desktop.ini
+icon*
