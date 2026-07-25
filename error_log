@@ -1,0 +1,6 @@
+[02-Oct-2019 04:31:55 UTC] PHP Warning:  mysqli_connect(): (HY000/1045): Access denied for user 'root'@'localhost' (using password: NO) in /home/u921882341/domains/odotz.com/public_html/database.php on line 6
+[02-Oct-2019 04:31:55 UTC] PHP Fatal error:  Uncaught Error: Call to undefined function mysql_error() in /home/u921882341/domains/odotz.com/public_html/database.php:8
+Stack trace:
+#0 /home/u921882341/domains/odotz.com/public_html/contactus.php(2): include_once()
+#1 {main}
+  thrown in /home/u921882341/domains/odotz.com/public_html/database.php on line 8

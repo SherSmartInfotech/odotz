@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="shortcut icon" href="images/Logos.jpg" type="image/x-icon">
+    <meta charset="utf-8">
+    <title>O'Dotz | Ice Cream</title>
+    <!-- mobile responsive meta -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <!-- Slick Carousel -->
+    <link rel="stylesheet" href="plugins/slick/slick.css">
+    <link rel="stylesheet" href="plugins/slick/slick-theme.css">
+    <!-- FancyBox -->
+    <link rel="stylesheet" href="plugins/fancybox/jquery.fancybox.min.css">
+    <!-- Stylesheets -->
+    <link href="css/style.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="css/style1.css">
+    <link rel="stylesheet" type="text/css" href="css/style2.css">
+    <link rel="stylesheet" type="text/css" href="css/footer.css">
+    <!--Favicon-->
+    <link rel="shortcut icon" href="images/favicon.ico" type="image/x-icon">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <style type="text/css">
+        .MultiCarousel {
+            float: left;
+            overflow: hidden;
+            padding: 15px;
+            width: 100%;
+            position: relative;
+        }
+        
+        .MultiCarousel .MultiCarousel-inner {
+            transition: 1s ease all;
+            float: left;
+        }
+        
+        .MultiCarousel .MultiCarousel-inner .item {
+            float: left;
+        }
+        
+        .MultiCarousel .MultiCarousel-inner .item > div {
+            text-align: center;
+            padding: 10px;
+            margin: 10px;
+            background: white;
+            color: #666;
+            border: 1px solid;
+            box-shadow: 1px 0px 10px 1px;
+        }
+        
+        .MultiCarousel .leftLst,
+        .MultiCarousel .rightLst {
+            position: absolute;
+            border-radius: 50%;
+            top: calc(50% - 20px);
+        }
+        
+        .MultiCarousel .leftLst {
+            left: 0;
+        }
+        
+        .MultiCarousel .rightLst {
+            right: 0;
+        }
+        
+        .MultiCarousel .leftLst.over,
+        .MultiCarousel .rightLst.over {
+            pointer-events: none;
+            background: #ccc;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page-wrapper">
+        <!--header top-->
+        <!--Header Upper-->
+         <section class="header-uper" style="background: #f7f7f7; padding: 30px 0; border-top: 5px solid deepskyblue;">
+            <div class="container clearfix">
+               <div class="logo">
+                  <figure>
+                     <a href="index.html">
+                     <img src="images/Logos.jpg" alt="" class="img-logos">
+                     </a>
+                  </figure>
+                  <span style="color: #00adef; font-family: cursive; margin: 0 0 0 -20px; font-weight: bold;">
+                     The Bite Of Heaven
+                  </span>
+               </div>
+               <div class="right-side hidden-sm hidden-xs">
+                  <ul class="contact-info">
+                     <li class="item">
+                        <div class="icon-box">
+                           <i class="fa fa-envelope-o"></i>
+                        </div>
+                        <strong>Email</strong>
+                        <br>
+                        <a href="#">
+                        <span>info@odotz.com</span>
+                        </a>
+                     </li>
+                     <li class="item">
+                        <div class="icon-box">
+                           <i class="fa fa-phone"></i>
+                        </div>
+                        <strong>Customer Care</strong>
+                        <br>
+                        <span>+91 7778981349</span>
+                     </li>
+                  </ul>
+               </div>
+               <div class="header-top">
+            <div class="container clearfix">
+               <div class="top-right">
+                  <ul class="social-links">
+                     <li>
+                        <a href="https://www.facebook.com/ODOTZ.ICECREAM1/" target="_blank">
+                        <i class="fa fa-facebook" aria-hidden="true" ></i>
+                        </a>
+                     </li>
+                     <li>
+                        <a href="https://twitter.com/ODotzIceCream" target="_blank">
+                        <i class="fa fa-twitter" aria-hidden="true"></i>
+                        </a>
+                     </li>
+                     <li>
+                        <a href="https://www.instagram.com/odotzicecream1/" target="_blank">
+                        <i class="fa fa-instagram" aria-hidden="true"></i>
+                        </a>
+                     </li>
+                     <li>
+                        <a href="https://www.youtube.com/channel/UCqmnz1S5hPS7CPNAUK6i6kg/featured?view_as=subscriber" target="_blank">
+                        <i class="fa fa-youtube-play" aria-hidden="true"></i>
+                        </a>
+                     </li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+            </div>
+         </section>
+         <!--Header Upper-->
+        <!--Main Header-->
+        <nav class="navbar navbar-default">
+            <div class="container">
+                <!-- Brand and toggle get grouped for better mobile display -->
+                <div class="navbar-header">
+                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1" aria-expanded="false">
+                        <span class="sr-only">Toggle navigation</span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                        <span class="icon-bar"></span>
+                    </button>
+                </div>
+                <!-- Collect the nav links, forms, and other content for toggling -->
+                <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                    <ul class="nav navbar-nav">
+                        <li>
+                            <a href="index.html">Home</a>
+                        </li>
+                        <li class="active">
+                            <a href="products.html">Products</a>
+                        </li>
+                        <li>
+                            <a href="locations.html">Locations</a>
+                        </li>
+                        <li>
+                            <a href="becomepartner.html">Become a Partner</a>
+                        </li>
+                        <li>
+                            <a href="channelpartner.html">Partner Form</a>
+                        </li>
+                        <li>
+                            <a href="feedback.html">Feedback</a>
+                        </li>
+                        <li>
+                            <a href="about.html">About Us</a>
+                        </li>
+                        <li><a href="careers.html">Careers</a></li>
+                        <li>
+                            <a href="contact.html">Contact Us</a>
+                        </li>
+                    </ul>
+                </div <!-- /.navbar-collapse -->
+            </div>
+            <!-- /.container-fluid -->
+        </nav>
+        <!-- Product Gallary -->
+        <section id="team" class="pb-5">
+            <div class="container our-product">
+                <h5 class="section-title h1">OUR Products</h5>
+                <div class="row">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="product-grid8">
+                            <div class="product-image8">
+                                <a href="odotzicecreaminner.html" style="height:270px;">
+                                    <img class="pic-1" src="images/product/Odotzicecream/ODotz_Home.jpg" style="height:200px; margin-top:50px;">
+                                    <img class="pic-2" src="images/product/Odotzicecream/ODotz_Home.jpg" style="height:200px; margin-top:50px;">
+                                </a>
+                                <center><a href="odotzicecreaminner.html"><button class="btn btn-danger">Click here for more info</button></a></center><br>
+                            </div>
+                            <div class="product-content">
+                                <h3 class="title"><a href="odotzicecreaminner.html"><center>O'Dotz Ice Cream</center></a></h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="product-grid8">
+                            <div class="product-image8">
+                                <a href="scoopicecream.html" style="height:270px;">
+                                    <img class="pic-1" src="images/product/ScoopIceCream/Scoop_Home.jpg" style="height:220px; margin-top:30px;">
+                                    <img class="pic-2" src="images/product/ScoopIceCream/Scoop_Home.jpg" style="height:220px; margin-top:30px;">
+                                </a>
+                                <center><a href="scoopicecream.html"><button class="btn btn-danger">Click here for more info</button></a></center><br>
+                            </div>
+                            <div class="product-content">
+                                <h3 class="title"><a href="scoopicecream.html"><center>Scoop Ice Cream</center></a></h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="product-grid8">
+                            <div class="product-image8">
+                                <a href="coneicecreaminner.html" style="height:270px;">
+                                    <img class="pic-1" src="images/product/Cone/Cone_Home1.jpg" style="height:240px;">
+                                    <img class="pic-2" src="images/product/Cone/Cone_Home1.jpg" style="height:240px;">
+                                </a>
+                                <center><a href="coneicecreaminner.html"><button class="btn btn-danger">Click here for more info</button></a></center><br>
+                            </div>
+                            <div class="product-content">
+                                <h3 class="title"><a href="coneicecreaminner.html"><center>Cones</center></a></h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="product-grid8">
+                            <div class="product-image8">
+                                <a href="characterbarinner.html" style="height:270px;">
+                                    <img class="pic-1" src="images/product/CharacterBar/Choco Brownie Bar.jpeg" style="height:240px;">
+                                    <img class="pic-2" src="images/product/CharacterBar/Choco Brownie Bar.jpeg" style="height:240px;">
+                                </a>
+                                <center><a href="characterbarinner.html"><button class="btn btn-danger">Click here for more info</button></a></center><br>
+                            </div>
+                            <div class="product-content">
+                                <h3 class="title"><a href="characterbarinner.html"><center>Character Bars</center></a></h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <hr class="hidden-sm hidden-xs">
+                <div class="row">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="product-grid8">
+                            <div class="product-image8">
+                                <a href="livechocobarinner.html"  style="height:270px;">
+                                    <img class="pic-1" src="images/product/LiveChocobar/Topping.png" style="height:250px;">
+                                    <img class="pic-2" src="images/product/LiveChocobar/Topping.png" style="height:250px;">
+                                </a>
+                                <center><a href="livechocobarinner.html"><button class="btn btn-danger">Click here for more info</button></a></center><br>
+                            </div>
+                            <div class="product-content">
+                                <h3 class="title"><a href="livechocobarinner.html"><center>Live Chocobars</center></a></h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="product-grid8">
+                            <div class="product-image8">
+                                <a href="chocoballsinner.html" style="height:270px;">
+                                    <img class="pic-1" src="images/product/Chocoballs/Chocoballs_Home.png" style="height:235px;">
+                                    <img class="pic-2" src="images/product/Chocoballs/Chocoballs_Home.png" style="height:235px;">
+                                </a>
+                                <center><a href="chocoballsinner.html"><button class="btn btn-danger">Click here for more info</button></a></center><br>
+                            </div>
+                            <div class="product-content">
+                                <h3 class="title"><a href="chocoballsinner.html"><center>Choco Balls</center></a></h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="product-grid8">
+                            <div class="product-image8">
+                                <a href="sundaeinner.html" style="height:270px;">
+                                    <img class="pic-1" src="images/product/Sundae/Sundae_Home.jpg" style="height:200px; margin-top:35px;">
+                                    <img class="pic-2" src="images/product/Sundae/Sundae_Home.jpg" style="height:200px; margin-top:35px;">
+                                </a>
+                                <center><a href="sundaeinner.html"><button class="btn btn-danger">Click here for more info</button></a></center><br>
+                            </div>
+                            <div class="product-content">
+                                <h3 class="title"><a href="sundaeinner.html"><center>Sundae Ice Cream</center></a></h3>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-3 col-sm-6">
+                        <div class="product-grid8">
+                            <div class="product-image8">
+                                <a href="rainbowinner.html" style="height:270px;">
+                                    <img class="pic-1" src="images/product/Rainbow/Rainbow1.jpg">
+                                    <img class="pic-2" src="images/product/Rainbow/Rainbow1.jpg">
+                                </a>
+                                <center><a href="rainbowinner.html"><button class="btn btn-danger">Click here for more info</button></a></center><br>
+                            </div>
+                            <div class="product-content">
+                                <h3 class="title"><a href="rainbowinner.html"><center>Rainbow</center></a></h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <hr class="hidden-sm hidden-xs">
+                <div class="row">
+                    <div class="col-md-3 col-sm-6">
+                        <div class="product-grid8">
+                            <div class="product-image8">
+                                <a href="upcommingproduct.html" style="height:270px;">
+                                    <img class="pic-1" src="images/product/UpcomingProduct/02.jpg" style="height:250px;">
+                                    <img class="pic-2" src="images/product/UpcomingProduct/02.jpg" style="height:250px;">
+                                </a>
+                                <center><a href="upcommingproduct.html"><button class="btn btn-danger">Click here for more info</button></a></center><br>
+                            </div>
+                            <div class="product-content">
+                                <h3 class="title"><a href="upcommingproduct.html"><center>Upcoming Products</center></a></h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--Business Opportunity-->
+<!--footer-main-->
+         <footer class="footer">
+            <div class="container bottom_border">
+               <div class="row">
+                  <div class=" col-sm-4 col-md col-sm-4  col-12 col res-ftr">
+                     <h5 class="headin5_amrc col_white_amrc pt2">O'Dotz Ice Cream</h5>
+                     <!--headin5_amrc-->
+                     <p class="mb10">At O'Dotz Ice Cream, our job is to make people happy. Yes, our Ice Cream has unique shape but it’s all in the name of putting a smile on someone’s face. O'Dotz Ice Cream is Gujarat's first-ever Ball-Shaped Ice Cream invented by our creative team!</p>
+                  </div>
+                  <div class=" col-sm-4 col-md  col-6 col" style="text-align:center;">
+                     <h5 class="headin5_amrc col_white_amrc pt2">
+                        <center>Get In Touch</center>
+                     </h5>
+                     <!--headin5_amrc-->
+                     <ul class="footer_ul_amrc">
+                        <p><i class="fa fa-map-marker"></i>&nbsp;Shop No. B/9, Amardeep Apartment</p>
+                        <P>Ranip, Ahmedabad - 382480</p>
+                     </ul>
+                     <ul class="footer_ul_amrc">
+                        <p><i class="fa fa-map-marker"></i>&nbsp;A7, Meldi Estate</p>
+                        <P>Gota, Ahmedabad - 382481</p>
+                     </ul>
+                     <!--footer_ul_amrc ends here-->
+                  </div>
+                  <div class=" col-sm-4 col-md  col-6 col res-class" style="text-align:right;">
+                     <h5 class="headin5_amrc col_white_amrc pt2">Contact us</h5>
+                     <!--headin5_amrc ends here-->
+                     <p><i class="fa fa-phone"></i>  +91-77789 81349  </p>
+                     <p><i class="fa fa fa-envelope"></i> info@odotz.com  </p>
+                     <!--footer_ul2_amrc ends here-->
+                  </div>
+               </div>
+            </div>
+            <div class="container">
+               <ul class="foote_bottom_ul_amrc">
+                  <li><a href="index.html">Home</a></li>
+                  <li><a href="products.html">Products</a></li>
+                  <li><a href="locations.html">Locations</a></li>
+                  <li><a href="becomepartner.html">Become a partner</a></li>
+                  <li><a href="channelpartner.html">Partner Form</a></li>
+                  <li><a href="feedback.html">Feedback</a></li>
+                  <li><a href="about.html">About Us</a></li>
+                  <li><a href="careers.html">Careers</a></li>
+                  <li><a href="contact.html">Contact Us</a></li>
+               </ul>
+               <!--foote_bottom_ul_amrc ends here-->
+               <p class="text-center">Copyright @2019 | Designed With by <a href="#">O'Dotz Ice Cream</a></p>
+               <ul class="social_footer_ul">
+                  <li><a href="https://www.facebook.com/ODOTZ.ICECREAM1/" target="_blank"><i class="fa fa-facebook"></i></a></li>
+                  <li><a href="https://twitter.com/ODotzIceCream" target="_blank"><i class="fa fa-twitter"></i></a></li>
+                  <li><a href="https://www.instagram.com/odotzicecream1/" target="_blank"><i class="fa fa-instagram"></i></a></li>
+                  <li><a href="https://www.youtube.com/channel/UCqmnz1S5hPS7CPNAUK6i6kg/featured?view_as=subscriber" target="_blank"><i class="fa fa-youtube-play"></i></a></li>
+               </ul>
+               <!--social_footer_ul ends here-->
+            </div>
+         </footer>
+         <!--End footer-main-->
+    </div>
+    <!--End pagewrapper-->
+    <!--Scroll to top-->
+    <div class="scroll-to-top scroll-to-target" data-target=".header-top">
+        <span class="icon fa fa-angle-up"></span>
+    </div>
+    <script src="plugins/jquery.js"></script>
+    <script src="plugins/bootstrap.min.js"></script>
+    <script src="plugins/bootstrap-select.min.js"></script>
+    <!-- Slick Slider -->
+    <script src="plugins/slick/slick.min.js"></script>
+    <script src="js/script.js"></script>
+    <script type="text/javascript">
+        $(document).ready(function() {
+            var itemsMainDiv = ('.MultiCarousel');
+            var itemsDiv = ('.MultiCarousel-inner');
+            var itemWidth = "";
+
+            $('.leftLst, .rightLst').click(function() {
+                var condition = $(this).hasClass("leftLst");
+                if (condition)
+                    click(0, this);
+                else
+                    click(1, this)
+            });
+
+            ResCarouselSize();
+
+            $(window).resize(function() {
+                ResCarouselSize();
+            });
+
+            //this function define the size of the items
+            function ResCarouselSize() {
+                var incno = 0;
+                var dataItems = ("data-items");
+                var itemClass = ('.item');
+                var id = 0;
+                var btnParentSb = '';
+                var itemsSplit = '';
+                var sampwidth = $(itemsMainDiv).width();
+                var bodyWidth = $('body').width();
+                $(itemsDiv).each(function() {
+                    id = id + 1;
+                    var itemNumbers = $(this).find(itemClass).length;
+                    btnParentSb = $(this).parent().attr(dataItems);
+                    itemsSplit = btnParentSb.split(',');
+                    $(this).parent().attr("id", "MultiCarousel" + id);
+
+                    if (bodyWidth >= 1200) {
+                        incno = itemsSplit[3];
+                        itemWidth = sampwidth / incno;
+                    } else if (bodyWidth >= 992) {
+                        incno = itemsSplit[2];
+                        itemWidth = sampwidth / incno;
+                    } else if (bodyWidth >= 768) {
+                        incno = itemsSplit[1];
+                        itemWidth = sampwidth / incno;
+                    } else {
+                        incno = itemsSplit[0];
+                        itemWidth = sampwidth / incno;
+                    }
+                    $(this).css({
+                        'transform': 'translateX(0px)',
+                        'width': itemWidth * itemNumbers
+                    });
+                    $(this).find(itemClass).each(function() {
+                        $(this).outerWidth(itemWidth);
+                    });
+
+                    $(".leftLst").addClass("over");
+                    $(".rightLst").removeClass("over");
+
+                });
+            }
+
+            //this function used to move the items
+            function ResCarousel(e, el, s) {
+                var leftBtn = ('.leftLst');
+                var rightBtn = ('.rightLst');
+                var translateXval = '';
+                var divStyle = $(el + ' ' + itemsDiv).css('transform');
+                var values = divStyle.match(/-?[\d\.]+/g);
+                var xds = Math.abs(values[4]);
+                if (e == 0) {
+                    translateXval = parseInt(xds) - parseInt(itemWidth * s);
+                    $(el + ' ' + rightBtn).removeClass("over");
+
+                    if (translateXval <= itemWidth / 2) {
+                        translateXval = 0;
+                        $(el + ' ' + leftBtn).addClass("over");
+                    }
+                } else if (e == 1) {
+                    var itemsCondition = $(el).find(itemsDiv).width() - $(el).width();
+                    translateXval = parseInt(xds) + parseInt(itemWidth * s);
+                    $(el + ' ' + leftBtn).removeClass("over");
+
+                    if (translateXval >= itemsCondition - itemWidth / 2) {
+                        translateXval = itemsCondition;
+                        $(el + ' ' + rightBtn).addClass("over");
+                    }
+                }
+                $(el + ' ' + itemsDiv).css('transform', 'translateX(' + -translateXval + 'px)');
+            }
+
+            //It is used to get some elements from btn
+            function click(ell, ee) {
+                var Parent = "#" + $(ee).parent().attr("id");
+                var slide = $(Parent).attr("data-slide");
+                ResCarousel(ell, Parent, slide);
+            }
+
+        });
+    </script>
+</body>
+
+</html>
